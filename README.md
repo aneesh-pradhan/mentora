@@ -97,7 +97,7 @@ Generating a roadmap also needs the Python `/generate-roadmap` service, which is
 
 ## Secrets
 
-`backend/.env` used to be committed and is no longer tracked. The old key values are still in git history. Rotating the keys does not remove them from old commits. Purging history (for example `git filter-repo`, followed by a force push) is a separate decision and is not part of normal development on this repo.
+`backend/.env` used to be committed. Its keys have been revoked, and the file was removed from the git history in December 2026. If you cloned the repo before then, clone it again.
 
 ## License
 
